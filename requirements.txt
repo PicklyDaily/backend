@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+torch>=2.1
+numpy>=1.24

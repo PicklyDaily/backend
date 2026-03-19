@@ -1,0 +1,178 @@
+[
+  {
+    "id": "q_party",
+    "text": "몇 명이서 먹나요?",
+    "answers": [
+      {
+        "id": "solo",
+        "label": "혼자"
+      },
+      {
+        "id": "duo",
+        "label": "2명"
+      },
+      {
+        "id": "group",
+        "label": "3명 이상"
+      }
+    ],
+    "group": "context"
+  },
+  {
+    "id": "q_diet",
+    "text": "지금 다이어트 / 클린하게 먹고 싶나요?",
+    "answers": [
+      {
+        "id": "yes",
+        "label": "응, 가볍고 클린하게"
+      },
+      {
+        "id": "neutral",
+        "label": "보통"
+      },
+      {
+        "id": "no",
+        "label": "상관없어, 맛있으면 돼"
+      }
+    ],
+    "group": "health"
+  },
+  {
+    "id": "q_spicy",
+    "text": "매운 음식은 얼마나 괜찮아요?",
+    "answers": [
+      {
+        "id": "high",
+        "label": "매운 거 잘 먹어"
+      },
+      {
+        "id": "medium",
+        "label": "적당히"
+      },
+      {
+        "id": "low",
+        "label": "안 맵게"
+      }
+    ],
+    "group": "taste"
+  },
+  {
+    "id": "q_soup",
+    "text": "국물 요리가 당기나요?",
+    "answers": [
+      {
+        "id": "yes",
+        "label": "국물 땡겨"
+      },
+      {
+        "id": "neutral",
+        "label": "상관없어"
+      },
+      {
+        "id": "no",
+        "label": "국물 없이"
+      }
+    ],
+    "group": "taste"
+  },
+  {
+    "id": "q_cuisine",
+    "text": "지금 어떤 계열이 끌려요?",
+    "answers": [
+      {
+        "id": "kr",
+        "label": "한식"
+      },
+      {
+        "id": "cn",
+        "label": "중식"
+      },
+      {
+        "id": "jp",
+        "label": "일식"
+      },
+      {
+        "id": "western",
+        "label": "양식"
+      },
+      {
+        "id": "seasia",
+        "label": "동남아"
+      },
+      {
+        "id": "any",
+        "label": "아무거나"
+      }
+    ],
+    "group": "cuisine"
+  },
+  {
+    "id": "q_fullness",
+    "text": "오늘은 어느 정도 든든함이 필요해요?",
+    "answers": [
+      {
+        "id": "light",
+        "label": "가볍게"
+      },
+      {
+        "id": "medium",
+        "label": "적당히"
+      },
+      {
+        "id": "heavy",
+        "label": "든든하게"
+      }
+    ],
+    "group": "fullness"
+  },
+  {
+    "id": "q_base",
+    "text": "무슨 타입이 더 끌리나요?",
+    "answers": [
+      {
+        "id": "rice",
+        "label": "밥"
+      },
+      {
+        "id": "noodle",
+        "label": "면"
+      },
+      {
+        "id": "bread_fastfood",
+        "label": "빵/패스트푸드"
+      },
+      {
+        "id": "salad",
+        "label": "샐러드/가벼운 것"
+      },
+      {
+        "id": "meat",
+        "label": "고기 중심"
+      },
+      {
+        "id": "any",
+        "label": "아무거나"
+      }
+    ],
+    "group": "format"
+  },
+  {
+    "id": "q_temp",
+    "text": "온도감은 어때요?",
+    "answers": [
+      {
+        "id": "hot",
+        "label": "뜨끈한 거"
+      },
+      {
+        "id": "cold",
+        "label": "차갑고 시원한 거"
+      },
+      {
+        "id": "any",
+        "label": "상관없어"
+      }
+    ],
+    "group": "temperature"
+  }
+]
